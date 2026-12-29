@@ -1,0 +1,17 @@
+{
+  "domain": "scribe_stt",
+  "name": "ElevenLabs Scribe (live)",
+  "codeowners": [
+    "@chuck-amuck"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "stt"
+  ],
+  "documentation": "https://github.com/chuck-amuck/ha-scribe-stt",
+  "integration_type": "service",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/chuck-amuck/ha-scribe-stt/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

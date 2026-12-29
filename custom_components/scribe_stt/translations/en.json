@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ElevenLabs Scribe",
+        "description": "The key needs Speech to Text and Models: Read. Add the integration again to make another engine with its own settings.",
+        "data": {
+          "name": "Name",
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "ElevenLabs refused the API key.",
+      "cannot_connect": "Couldn't reach ElevenLabs."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Scribe settings",
+        "data": {
+          "mode": "Mode",
+          "live_model": "Live model",
+          "batch_model": "Batch model",
+          "keyterms": "Name hints",
+          "final_timeout": "Wait for the live transcript",
+          "fallback_entity": "If ElevenLabs fails, use"
+        },
+        "data_description": {
+          "mode": "Live streams while you talk and has text ready as you stop. Batch uploads the recording when you stop. Either falls back to batch, then to the engine below.",
+          "keyterms": "Unusual words to listen for, one per line (up to 100, 1,000 characters in all, 5 words each). Everyday words can make things worse.",
+          "final_timeout": "How long to wait after you stop talking before giving up on live and uploading instead.",
+          "fallback_entity": "Another speech-to-text engine, such as Google Cloud."
+        }
+      }
+    },
+    "error": {
+      "keyterms_too_many": "More than 100 name hints.",
+      "keyterms_too_long": "Name hints are over 1,000 characters in all.",
+      "keyterm_invalid": "A name hint is over 50 characters or 5 words, or uses < > { } [ ] or \\.",
+      "fallback_loop": "Choose an engine that isn't an ElevenLabs Scribe engine."
+    }
+  },
+  "selector": {
+    "mode": {
+      "options": {
+        "live": "Live",
+        "batch": "Batch"
+      }
+    }
+  }
+}
