@@ -38,7 +38,7 @@
     "error": {
       "keyterms_too_many": "More than 100 name hints.",
       "keyterms_too_long": "Name hints are over 1,000 characters in all.",
-      "keyterm_invalid": "A name hint is over 50 characters or 5 words, or uses < > { } [ ] or \\.",
+      "keyterm_invalid": "A name hint is over 50 characters or 5 words, or uses angle brackets, braces, square brackets or a backslash.",
       "fallback_loop": "Choose an engine that isn't an ElevenLabs Scribe engine."
     }
   },
