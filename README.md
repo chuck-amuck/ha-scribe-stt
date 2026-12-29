@@ -54,6 +54,31 @@ Each entry is one engine (`stt.<entry name>`). Add the integration again for a s
 
 More than 100 name hints would bill every batch request as at least 20 s, so batch is capped at 100 too.
 
+## Name hints
+
+Name hints are ElevenLabs' *keyterms*: a list of words the transcription is nudged toward. The integration sends them
+with every request, live and batch. Use them for words a speech engine wouldn't guess:
+
+- names of pets, people and rooms (for example "Biscuit" or "Maya's room")
+- product names (STARKVIND, Nanoleaf, Aqara)
+- made-up or odd spellings (LedFx, TizenTube)
+
+Put one per line in the entry's **Configure**. Leave out everyday words: they can make other words come out wrong.
+Hints cost a little extra per hour of audio on ElevenLabs' side.
+
+### Name hints vs aliases
+
+They fix different steps, and you can use both:
+
+- **Name hints fix hearing.** They change what text comes back, so "Maya's lamp" stops arriving as
+  "Myer's lamp".
+- **Aliases fix understanding.** They're built into Home Assistant and work with any speech engine: extra names that
+  Assist matches to an entity, whatever spelling arrives. Add them in **Settings → Voice assistants → Expose**, click
+  the entity, and fill in **Aliases**.
+
+Use a hint when a name is misheard in different ways each time, and an alias when it's always heard as the same
+sensible words (for example, "LED effects" for a switch called LedFx).
+
 ## Checking what happened
 
 The entity's attributes show the last recording:
